@@ -1,0 +1,18 @@
+/* Example creamy green: #cce7d0 */
+body {
+    background-color: #cce7d0; /* optional if you want body bg */
+}
+
+a, a:visited {
+    color: #3a7d44; /* links color */
+}
+
+header, nav {
+    background-color: #cce7d0; /* header/nav bg */
+}
+
+/* Optional: buttons or CTA highlights */
+button, .btn {
+    background-color: #3a7d44;
+    color: #fff;
+}
